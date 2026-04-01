@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  background: #050505;
+  color: #00ff9f;
+  font-family: monospace;
+}
+
+.container {
+  padding: 20px;
+  text-align: center;
+}
+
+.title {
+  font-size: 28px;
+  margin-bottom: 30px;
+  text-shadow: 0 0 10px #00ff9f;
+}
+
+.uploadBox {
+  border: 2px dashed #00ff9f;
+  padding: 40px;
+  margin: auto;
+  width: 300px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.uploadBox:hover {
+  box-shadow: 0 0 15px #00ff9f;
+}
+
+.fileInfo {
+  margin-top: 20px;
+  border: 1px solid #00ff9f;
+  padding: 15px;
+  width: 300px;
+  margin-left: auto;
+  margin-right: auto;
+}
